@@ -3,219 +3,169 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Legende Românești</title>
-  <link rel="icon" type="image/png" href="images/Gemini_Generated_Image_6dan7s6dan7s6dan (1).png">
-  <link rel="stylesheet" href="style.css" />
+  <title>Legende Românești | Portal de Istorie</title>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;700&family=Open+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="images/Gemini_Generated_Image_6dan7s6dan7s6dan (1).png" type="image/x-icon">
 </head>
 <body>
-  <header>
-    <div class="container">
-      <h1 class="logo"><a href="index.html">Legende Românești</a></h1>
-    <nav>
-  <ul class="nav-links">
-    <li><a href="index.html">Acasă</a></li>
 
-    <!-- Dropdown Categorii -->
- <li class="dropdown">
-  <button type="button" class="dropbtn">Categorii</button>
-  <ul class="dropdown-content">
-    <li><button type="button" class="cat-btn" data-cat="istorie-antica">Istorie Antică</button></li>
-    <li><button type="button" class="cat-btn" data-cat="evul-mediu">Evul Mediu</button></li>
-    <li><button type="button" class="cat-btn" data-cat="epoca-moderna">Epoca Modernă</button></li>
-    <li><button type="button" class="cat-btn" data-cat="romania-contemporana">România Contemporană</button></li>
-    <li><button type="button" class="cat-btn" data-cat="legende">Legende</button></li>
-    <li><button type="button" class="cat-btn" data-cat="toate">Toate</button></li>
-  </ul>
-</li>
+  <header class="main-header">
+    <div class="header-top">
+      <div class="container flex-row">
+        <span class="date-display" id="currentDate"></span>
+        <div class="socials">
+          <a href="https://www.facebook.com/profile.php?id=61581979617355" target="_blank">Facebook</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+    </div>
 
+    <div class="header-main">
+      <div class="container flex-row">
+        <div class="logo">
+          <a href="index.html">LEGENDE<span>ROMÂNEȘTI</span></a>
+        </div>
+        
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="Caută articole..." aria-label="Caută">
+          <button id="searchBtn">🔍</button>
+        </div>
 
+        <div class="theme-switch-wrapper">
+           <label class="theme-switch" for="checkbox">
+            <input type="checkbox" id="checkbox" />
+            <div class="slider round"></div>
+          </label>
+        </div>
+        
+        <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+      </div>
+    </div>
 
-
-    <li><a href="#">Despre</a></li>
-    <li><a href="#">Contact</a></li>
-  </ul>
-</nav>
-
-      <!-- Comutator light/dark -->
-    <label for="theme" class="theme">
-  <span class="theme__toggle-wrap">
-    <input id="theme" class="theme__toggle" type="checkbox" role="switch" name="theme" value="dark">
-    <span class="theme__fill"></span>
-    <span class="theme__icon">
-      <span class="theme__icon-part"></span>
-      <span class="theme__icon-part"></span>
-      <span class="theme__icon-part"></span>
-      <span class="theme__icon-part"></span>
-      <span class="theme__icon-part"></span>
-      <span class="theme__icon-part"></span>
-      <span class="theme__icon-part"></span>
-      <span class="theme__icon-part"></span>
-      <span class="theme__icon-part"></span>
-    </span>
-  </span>
-</label>
+    <nav class="main-nav" id="mainNav">
+      <div class="container">
+        <ul class="nav-links">
+          <li><button class="cat-btn active" data-cat="toate">Toate</button></li>
+          <li><button class="cat-btn" data-cat="istorie-antica">Istorie Antică</button></li>
+          <li><button class="cat-btn" data-cat="evul-mediu">Evul Mediu</button></li>
+          <li><button class="cat-btn" data-cat="epoca-moderna">Epoca Modernă</button></li>
+          <li><button class="cat-btn" data-cat="romania-contemporana">Contemporan</button></li>
+          <li><button class="cat-btn" data-cat="legende">Legende & Mituri</button></li>
+        </ul>
+      </div>
+    </nav>
   </header>
 
-  <main class="content">
-    <section class="articles">
-  <a href="articol_castelul_bran.html" class="card" data-categorie="evul-mediu">
-    <div class="card-image">
-      <img src="images/Castelul-Bran-shutterstock-3-3323005901.jpg" alt="Castelul Bran">
+  <main class="container">
+    
+    <div id="noResults" class="no-results" style="display:none;">
+      <h3>Nu am găsit articole care să corespundă căutării.</h3>
     </div>
-    <div class="card-content">
-      <h3>Castelul Bran</h3>
-      <p>„Acolo, între crestele Carpaților, veghează tăcut asupra trecătorii, un castel de piatră și mit – Branul.”</p>
-    </div>
-  </a>
 
-  <a href="articol_sanziene.html" class="card" data-categorie="legende">
-    <div class="card-image">
-      <img src="images/sanziene.png" alt="Sanziene">
-    </div>
-    <div class="card-content">
-      <h3>Sânzienele</h3>
-      <p>Origine, mituri și magia unei nopti fermecate</p>
-    </div>
-  </a>
+    <section class="news-grid" id="articlesContainer">
 
-  <a href="articol_strigoi.html" class="card" data-categorie="legende">
-    <div class="card-image">
-      <img src="images/Gemini_Generated_Image_p34s9dp34s9dp34s.jpg" alt="România Modernă">
-    </div>
-    <div class="card-content">
-      <h3>Strigoii din România</h3>
-      <p>Umbrele Nevăzute ale Folclorului</p>
-    </div>
-  </a>
-  <a href="articol_dacii_si_misterul_cetatilor_ascunse.html" class="card" data-categorie="istorie-antica">
-    <div class="card-image">
-      <img src="images/daci-2331495643.jpg" alt="Dacii">
-    </div>
-    <div class="card-content">
-      <h3>Dacii și misterul cetăților ascunse</h3>
-      <p>Explorează lumea dacilor, cetățile lor misterioase și legendele comorilor ascunse în Carpați.</p>
-    </div>
-  </a>
-  <a href="articol_unirea_principatelor.html" class="card" data-categorie="epoca-moderna">
-    <div class="card-image">
-      <img src="images/unirea-principatelor-romane-24-ianuarie-1859-e1548322431895.png" alt="România Modernă">
-    </div>
-    <div class="card-content">
-      <h3>Unirea Principatelor</h3>
-      <p>Află cum Alexandru Ioan Cuza a unit Moldova și Țara Românească, punând bazele statului modern român.</p>
+      <article class="card" data-categorie="evul-mediu">
+        <a href="articol_castelul_bran.html" class="card-link">
+          <div class="card-image-wrapper">
+            <span class="category-tag">Evul Mediu</span>
+            <img src="images/Castelul-Bran-shutterstock-3-3323005901.jpg" alt="Castelul Bran">
+          </div>
+          <div class="card-content">
+            <h2>Castelul Bran: Între crestele Carpaților și mitul lui Dracula</h2>
+            <p class="excerpt">Acolo, între crestele Carpaților, veghează tăcut asupra trecătorii un castel de piatră și mit. Descoperă adevărul istoric din spatele legendei.</p>
+            <span class="read-more">Citește tot articolul &rarr;</span>
+          </div>
+        </a>
+      </article>
 
-    </div>
-  </a>
-  <a href="articol_romania_moderna.html" class="card" data-categorie="romania-contemporana">
+      <article class="card" data-categorie="legende">
+        <a href="articol_sanziene.html" class="card-link">
+          <div class="card-image-wrapper">
+            <span class="category-tag">Legende</span>
+            <img src="images/sanziene.png" alt="Sanziene">
+          </div>
+          <div class="card-content">
+            <h3>Noaptea de Sânziene</h3>
+            <p class="excerpt">Origine, mituri și magia unei nopți fermecate în folclorul românesc.</p>
+          </div>
+        </a>
+      </article>
 
-    <div class="card-image">
-      <img src="images/romania_moderna.1.jpg" alt="România Modernă">
-    </div>
-    <div class="card-content">
-      <h3>România Modernă – De la reformele principale la identitatea europeană</h3>
-      <p>O privire amplă asupra transformării României în epoca modernă, de la marile reforme politice și sociale până la drumul către Europa contemporană.</p>
-    </div>
-  </a>
-  <a href="articol_Mihai_Viteazul.html" class="card" data-categorie="evul-mediu">
+      <article class="card" data-categorie="istorie-antica">
+        <a href="articol_dacii_si_misterul_cetatilor_ascunse.html" class="card-link">
+          <div class="card-image-wrapper">
+            <span class="category-tag">Istorie Antică</span>
+            <img src="images/daci-2331495643.jpg" alt="Dacii">
+          </div>
+          <div class="card-content">
+            <h3>Dacii și misterul cetăților din munți</h3>
+            <p class="excerpt">Explorează lumea dacilor și comorile ascunse în inima Carpaților.</p>
+          </div>
+        </a>
+      </article>
 
-    <div class="card-image">
-      <img src="images/mihai-viteazul-portret-de-valentin-tanase.jpg-1910001747 (1).jpg" alt="Mihai Viteazul">
-    </div>
-    <div class="card-content">
-      <h3>Mihai Viteazul și Prima Unire a Țărilor Românești (1600).</h3>
-      <p>Descoperă povestea fascinantă a lui Mihai Viteazul, liderul vizionar care a unit pentru prima dată cele trei țări românești în 1600. O istorie plină de curaj, trădare și legendă.</p>
-    </div>
-  </a>
-  <a href="articol_balaurii.html" class="card" data-categorie="legende">
-    <div class="card-image">
-      <img src="images/balaurii.png" alt="România Modernă">
-    </div>
-    <div class="card-content">
-      <h3>Balaurii – Monștrii Mitici ai Pământului Românesc</h3>
-      <p>O călătorie prin legendele vechi cu balauri, ființe uriașe și înfricoșătoare care au marcat folclorul românesc și poveștile eroilor din vechime.</p>
-    </div>
-  </a>
-</section>
+      <article class="card" data-categorie="epoca-moderna">
+        <a href="articol_unirea_principatelor.html" class="card-link">
+          <div class="card-image-wrapper">
+            <span class="category-tag">Epoca Modernă</span>
+            <img src="images/unirea-principatelor-romane-24-ianuarie-1859-e1548322431895.png" alt="Unirea">
+          </div>
+          <div class="card-content">
+            <h3>Mica Unire de la 1859</h3>
+            <p class="excerpt">Cum Alexandru Ioan Cuza a pus bazele statului modern român.</p>
+          </div>
+        </a>
+      </article>
 
+      <article class="card" data-categorie="romania-contemporana">
+        <a href="articol_romania_moderna.html" class="card-link">
+          <div class="card-image-wrapper">
+            <span class="category-tag">Contemporan</span>
+            <img src="images/romania_moderna.1.jpg" alt="Romania Moderna">
+          </div>
+          <div class="card-content">
+            <h3>România Modernă și identitatea europeană</h3>
+            <p class="excerpt">O privire amplă asupra transformării României în secolul XX și XXI.</p>
+          </div>
+        </a>
+      </article>
 
+      <article class="card" data-categorie="evul-mediu">
+        <a href="articol_Mihai_Viteazul.html" class="card-link">
+          <div class="card-image-wrapper">
+            <span class="category-tag">Evul Mediu</span>
+            <img src="images/mihai-viteazul-portret-de-valentin-tanase.jpg-1910001747 (1).jpg" alt="Mihai Viteazul">
+          </div>
+          <div class="card-content">
+            <h3>Mihai Viteazul și Prima Unire</h3>
+            <p class="excerpt">Povestea fascinantă a liderului vizionar de la 1600.</p>
+          </div>
+        </a>
+      </article>
+
+      <article class="card" data-categorie="legende">
+        <a href="articol_balaurii.html" class="card-link">
+          <div class="card-image-wrapper">
+            <span class="category-tag">Mitologie</span>
+            <img src="images/balaurii.png" alt="Balaurii">
+          </div>
+          <div class="card-content">
+            <h3>Balaurii: Monștrii Mitici</h3>
+            <p class="excerpt">O călătorie prin legendele vechi cu ființe uriașe.</p>
+          </div>
+        </a>
+      </article>
+      
+    </section>
   </main>
 
   <footer>
-    <p>© 2025 Legende Românești | Toate drepturile rezervate</p>
-    <div class="social-links">
-      <a href="#">Instagram</a>
-      <a href="https://www.facebook.com/profile.php?id=61581979617355" target="_blank">Facebook</a>
-      <a href="#">TikTok</a>
+    <div class="container">
+      <p>&copy; 2025 Legende Românești. Toate drepturile rezervate.</p>
     </div>
   </footer>
 
- <script>
-  const toggle = document.getElementById("theme");
-  const body = document.body;
-
-  // Încarcă tema salvată
-  const savedTheme = localStorage.getItem("theme");
-  if (savedTheme === "dark") {
-    body.classList.add("dark");
-    toggle.checked = true;
-  }
-
-  toggle.addEventListener("change", () => {
-    const isDark = toggle.checked;
-    body.classList.toggle("dark", isDark);
-    localStorage.setItem("theme", isDark ? "dark" : "light");
-  });
-
-
-  // ==== DESCHIDERE / ÎNCHIDERE DROPDOWN ====
-
-  const dropdown = document.querySelector(".dropdown");
-  const dropBtn = document.querySelector(".dropbtn");
-
-  // Click pe "Categorii"
-  dropBtn.addEventListener("click", () => {
-    dropdown.classList.toggle("open");
-  });
-
-
-// ==== FILTRARE ARTICOLE ====
-function filtreaza(cat) {
-  const cards = document.querySelectorAll(".card");
-
-  cards.forEach(card => {
-    const cardCat = card.dataset.categorie;
-    if (cat === "toate" || cardCat === cat) {
-      card.style.display = "";
-    } else {
-      card.style.display = "none";
-    }
-  });
-
-  // închide dropdown-ul imediat
-  const dropdown = document.querySelector(".dropdown");
-  dropdown.classList.add("force-hide");
-
-  // 0.2s mai târziu hover devine activ din nou
-  setTimeout(() => dropdown.classList.remove("force-hide"), 200);
-}
-
-// ==== butoanele de categorie ====
-document.querySelectorAll(".cat-btn").forEach(btn => {
-  btn.addEventListener("click", () => {
-    filtreaza(btn.dataset.cat);
-  });
-});
-// ========== FILTRARE AUTOMATĂ DIN URL ==========
-const urlParams = new URLSearchParams(window.location.search);
-const categorieURL = urlParams.get("categorie");
-
-if (categorieURL) {
-  filtreaza(categorieURL);
-}
-
-</script>
-
-
-
+  <script src="js/script.js"></script>
 </body>
 </html>
