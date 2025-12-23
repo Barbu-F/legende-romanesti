@@ -52,6 +52,24 @@ ul { list-style: none; }
     justify-content: space-between;
     align-items: center;
 }
+/* SOCIAL MEDIA LINKS - EXACT CA PE INDEX */
+.socials a {
+    color: #333;
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.socials a:hover {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.socials a:first-child {
+    margin-left: 0;
+}
 
 /* --- HEADER --- */
 .header-top {
@@ -467,4 +485,75 @@ footer {
         height: 300px; 
         min-height: 300px;
     }
+}
+/* Soluție finală pentru header mobil */
+@media (max-width: 768px) {
+  .header-main .container.flex-row {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 100%;
+    overflow: visible;
+  }
+  
+  /* Logo - 30% din lățime */
+  .logo {
+    flex: 0 0 30%;
+    max-width: 30%;
+    overflow: hidden;
+  }
+  
+  .logo a {
+    font-size: 1.1rem;
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  
+  /* Search box - 40% din lățime */
+  .search-box {
+    flex: 0 0 40%;
+    max-width: 40%;
+    margin: 0 5px;
+  }
+  
+  .search-box input {
+    width: 100%;
+    padding: 6px 8px;
+    font-size: 0.8rem;
+  }
+  
+  /* Theme switch - 15% */
+  .theme-switch-wrapper {
+    flex: 0 0 15%;
+    max-width: 15%;
+    text-align: center;
+  }
+  
+  .theme-switch {
+    width: 35px;
+    height: 18px;
+    margin: 0 auto;
+  }
+  
+  .slider:before {
+    height: 12px;
+    width: 12px;
+  }
+  
+  input:checked + .slider:before {
+    transform: translateX(17px);
+  }
+  
+  /* Meniu mobil - 15% */
+  .mobile-menu-btn {
+    flex: 0 0 15%;
+    max-width: 15%;
+    padding: 6px;
+    font-size: 1.1rem;
+    text-align: center;
+  }
 }

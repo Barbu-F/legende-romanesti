@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Titlul Articolului | Legende Românești</title>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;700&family=Open+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="images/Gemini_Generated_Image_6dan7s6dan7s6dan (1).png" type="image/x-icon">
+  
+  <!-- Stiluri specifice pentru paginile de articol -->
+  <style>
+    /* Stiluri pentru conținutul articolului */
+    .article-container {
+      max-width: 1200px;
+      margin: 40px auto;
+      background: var(--card-bg);
+      padding: 50px;
+      border-radius: 8px;
+      box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+      border: 1px solid var(--border-color);
+    }
+
+    [data-theme="dark"] .article-container {
+      box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+    }
+
+    .article-header {
+      margin-bottom: 40px;
+      text-align: center;
+      padding-bottom: 30px;
+      border-bottom: 2px solid var(--border-color);
+    }
+
+    .article-category {
+      display: inline-block;
+      background: var(--primary-color);
+      color: white;
+      padding: 8px 20px;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .article-title {
+      font-size: 3rem;
+      line-height: 1.2;
+      margin-bottom: 25px;
+      color: var(--text-color);
+    }
+
+    .article-meta {
+      color: #666;
+      font-size: 0.95rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .article-meta span {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .article-meta i {
+      font-style: normal;
+      color: var(--primary-color);
+    }
+
+    .article-image {
+      width: 100%;
+      max-height: 600px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin: 30px 0;
+    }
+
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: var(--text-color);
+    }
+
+    .article-content h2 {
+      font-size: 2rem;
+      margin: 50px 0 20px;
+      color: var(--primary-color);
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .article-content h3 {
+      font-size: 1.6rem;
+      margin: 40px 0 15px;
+      color: var(--accent-color);
+    }
+
+    .article-content p {
+      margin-bottom: 25px;
+      text-align: justify;
+    }
+
+    .article-content blockquote {
+      border-left: 4px solid var(--primary-color);
+      padding-left: 30px;
+      margin: 40px 0;
+      font-style: italic;
+      color: #666;
+      font-size: 1.2rem;
+    }
+
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin: 30px 0;
+    }
+
+    .article-footer {
+      margin-top: 50px;
+      padding-top: 30px;
+      border-top: 2px solid var(--border-color);
+    }
+
+    .back-button {
+      display: inline-block;
+      background: var(--primary-color);
+      color: white;
+      padding: 12px 30px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background-color 0.3s;
+      margin-top: 20px;
+    }
+
+    .back-button:hover {
+      background: var(--accent-color);
+    }
+
+    /* Responsive pentru articol */
+    @media (max-width: 768px) {
+      .article-container {
+        padding: 30px 20px;
+        margin: 20px auto;
+      }
+
+      .article-title {
+        font-size: 2.2rem;
+      }
+
+      .article-meta {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .article-content {
+        font-size: 1rem;
+      }
+
+      .article-content h2 {
+        font-size: 1.8rem;
+      }
+
+      .article-content h3 {
+        font-size: 1.4rem;
+      }
+    }
+
+    /* Breadcrumb */
+    .breadcrumb {
+      margin: 20px 0;
+      font-size: 0.9rem;
+      color: #666;
+    }
+
+    .breadcrumb a {
+      color: var(--primary-color);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--accent-color);
+      text-decoration: underline;
+    }
+
+    .breadcrumb span {
+      margin: 0 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER - IDENTIC CU INDEX.HTML -->
+  <header class="main-header">
+    <div class="header-top">
+      <div class="container flex-row">
+        <span class="date-display" id="currentDate"></span>
+        <div class="socials">
+          <a href="https://www.facebook.com/profile.php?id=61581979617355" target="_blank">Facebook</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-main">
+      <div class="container flex-row">
+        <div class="logo">
+          <a href="index.html">LEGENDE<span>ROMÂNEȘTI</span></a>
+        </div>
+        
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="Caută articole..." aria-label="Caută">
+          <button id="searchBtn">🔍</button>
+        </div>
+
+        <div class="theme-switch-wrapper">
+           <label class="theme-switch" for="checkbox">
+            <input type="checkbox" id="checkbox" />
+            <div class="slider round"></div>
+          </label>
+        </div>
+        
+        <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+      </div>
+    </div>
+
+    <nav class="main-nav" id="mainNav">
+      <div class="container">
+        <ul class="nav-links">
+          <li><button class="cat-btn active" data-cat="toate">Toate</button></li>
+          <li><button class="cat-btn" data-cat="istorie-antica">Istorie Antică</button></li>
+          <li><button class="cat-btn" data-cat="evul-mediu">Evul Mediu</button></li>
+          <li><button class="cat-btn" data-cat="epoca-moderna">Epoca Modernă</button></li>
+          <li><button class="cat-btn" data-cat="romania-contemporana">Contemporan</button></li>
+          <li><button class="cat-btn" data-cat="legende">Legende & Mituri</button></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- CONȚINUTUL ARTICOLULUI -->
+  <main class="container">
+    <!-- Breadcrumb pentru navigație -->
+    <div class="breadcrumb">
+      <a href="index.html">Acasă</a> 
+      <span>/</span>
+      <span id="breadcrumbCategory">Categoria Articolului</span>
+      <span>/</span>
+      <span>Titlul Articolului</span>
+    </div>
+
+    <div class="article-container">
+      <!-- Header articol -->
+      <div class="article-header">
+        <div class="article-category" id="articleCategoryTag">Categoria</div>
+        <h1 class="article-title" id="articleTitle">Titlul Articolului</h1>
+        <div class="article-meta">
+          <span><i>📅</i> <span id="articleDate">Data publicării</span></span>
+          <span><i>⏱️</i> Timp de citire: 5 min</span>
+          <span><i>👁️</i> 1.234 vizualizări</span>
+        </div>
+      </div>
+
+      <!-- Imagine principală -->
+      <img src="images/articol-imagine.jpg" alt="Descriere imagine articol" class="article-image" id="articleImage">
+
+      <!-- Conținut articol -->
+      <div class="article-content" id="articleContent">
+        <!-- Exemplu de structură pentru conținut -->
+        <p><strong>Introducere.</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        
+        <h2>Primul subcapitol</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+        
+        <blockquote>
+          "Aceasta este o citare importantă din articol care atrage atenția cititorului asupra unui aspect esențial."
+        </blockquote>
+        
+        <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
+        
+        <h2>Al doilea subcapitol</h2>
+        <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.</p>
+        
+        <h3>Un sub-subcapitol</h3>
+        <p>Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem.</p>
+        
+        <h2>Concluzie</h2>
+        <p>Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur.</p>
+      </div>
+
+      <!-- Footer articol -->
+      <div class="article-footer">
+        <a href="index.html" class="back-button">← Înapoi la toate articolele</a>
+        
+        <!-- Dacă dorești și categorii recomandate -->
+        <div style="margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border-color);">
+          <h3 style="margin-bottom: 15px;">Articole similare:</h3>
+          <div id="relatedArticles" style="display: flex; gap: 15px; flex-wrap: wrap;">
+            <!-- Articolele vor fi adăugate dinamic prin JavaScript -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER - IDENTIC CU INDEX.HTML -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Legende Românești. Toate drepturile rezervate.</p>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT - ADĂUGĂM FUNCȚIONALITĂȚI SPECIFICE ARTICOLULUI -->
+  <script src="js/script.js"></script>
+  
+  <script>
+    // Funcționalități specifice pentru pagina de articol
+    document.addEventListener("DOMContentLoaded", () => {
+      
+      // 1. Setează categoria din URL sau din atributul data-categorie
+      function setCategoryFromArticle() {
+        // Verifică dacă există un atribut data-categorie în body sau container
+        const articleContainer = document.querySelector('.article-container');
+        const categoryFromData = articleContainer ? articleContainer.getAttribute('data-categorie') : null;
+        
+        // Sau poți extrage din URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const categoryFromUrl = urlParams.get('cat');
+        
+        // Determină categoria
+        const category = categoryFromData || categoryFromUrl || 'legende';
+        
+        // Actualizează breadcrumb și tag-ul categoriei
+        const breadcrumbCategory = document.getElementById('breadcrumbCategory');
+        const categoryTag = document.getElementById('articleCategoryTag');
+        
+        if (breadcrumbCategory && categoryTag) {
+          // Mapare nume categorii
+          const categoryNames = {
+            'istorie-antica': 'Istorie Antică',
+            'evul-mediu': 'Evul Mediu',
+            'epoca-moderna': 'Epoca Modernă',
+            'romania-contemporana': 'România Contemporană',
+            'legende': 'Legende & Mituri'
+          };
+          
+          const categoryName = categoryNames[category] || 'Categorie';
+          breadcrumbCategory.textContent = categoryName;
+          categoryTag.textContent = categoryName;
+          
+          // Adaugă atributul categoriei la container pentru filtrare
+          articleContainer.setAttribute('data-categorie', category);
+        }
+      }
+      
+      // 2. Actualizează data curentă pentru articol
+      function setArticleDate() {
+        const dateElement = document.getElementById('articleDate');
+        if (dateElement) {
+          const options = { year: 'numeric', month: 'long', day: 'numeric' };
+          dateElement.textContent = new Date().toLocaleDateString('ro-RO', options);
+        }
+      }
+      
+      // 3. Funcție pentru afișarea articolelor similare
+      function loadRelatedArticles() {
+        const relatedContainer = document.getElementById('relatedArticles');
+        if (!relatedContainer) return;
+        
+        // Obține categoria articolului curent
+        const articleContainer = document.querySelector('.article-container');
+        const currentCategory = articleContainer ? articleContainer.getAttribute('data-categorie') : 'legende';
+        
+        // Simulează date pentru articole similare (în producție acestea ar veni dintr-o bază de date)
+        const relatedArticles = [
+          { title: "Alt articol din aceeași categorie", category: currentCategory, link: "#", img: "images/related1.jpg" },
+          { title: "Articol conex", category: currentCategory, link: "#", img: "images/related2.jpg" },
+          { title: "Temă similară", category: currentCategory, link: "#", img: "images/related3.jpg" }
+        ];
+        
+        // Generează HTML pentru articolele similare
+        relatedArticles.forEach(article => {
+          const articleEl = document.createElement('div');
+          articleEl.style.cssText = 'flex: 1; min-width: 200px; max-width: 300px;';
+          articleEl.innerHTML = `
+            <a href="${article.link}" style="text-decoration: none; color: inherit;">
+              <div style="background: var(--border-color); height: 150px; border-radius: 4px; margin-bottom: 10px;"></div>
+              <h4 style="margin: 0; font-size: 1rem;">${article.title}</h4>
+              <small style="color: var(--primary-color);">${article.category}</small>
+            </a>
+          `;
+          relatedContainer.appendChild(articleEl);
+        });
+      }
+      
+      // 4. Funcție pentru redirecționarea către index cu filtrare categorie
+      function setupCategoryRedirects() {
+        const categoryBtns = document.querySelectorAll('.cat-btn');
+        
+        categoryBtns.forEach(btn => {
+          btn.addEventListener('click', (e) => {
+            const category = btn.getAttribute('data-cat');
+            
+            // Dacă categoria nu este "toate", adaugă parametru în URL
+            if (category !== 'toate') {
+              // Salvează categoria selectată în localStorage
+              localStorage.setItem('selectedCategory', category);
+              // Redirecționează către index.html cu categoria selectată
+              window.location.href = `index.html?cat=${category}`;
+            } else {
+              localStorage.removeItem('selectedCategory');
+              window.location.href = 'index.html';
+            }
+          });
+        });
+      }
+      
+      // 5. Verifică dacă există o categorie salvată și activează butonul corespunzător
+      function checkSavedCategory() {
+        const savedCategory = localStorage.getItem('selectedCategory');
+        if (savedCategory) {
+          const categoryBtns = document.querySelectorAll('.cat-btn');
+          categoryBtns.forEach(btn => {
+            btn.classList.remove('active');
+            if (btn.getAttribute('data-cat') === savedCategory) {
+              btn.classList.add('active');
+            }
+          });
+        }
+      }
+      
+      // 6. Funcție pentru search pe paginile de articol
+      function setupArticleSearch() {
+        const searchInput = document.getElementById('searchInput');
+        const searchBtn = document.getElementById('searchBtn');
+        
+        function performSearch() {
+          const searchTerm = searchInput.value.trim();
+          if (searchTerm) {
+            // Redirecționează către pagina principală cu termenul de căutare
+            localStorage.setItem('searchTerm', searchTerm);
+            window.location.href = `index.html?search=${encodeURIComponent(searchTerm)}`;
+          }
+        }
+        
+        if (searchInput && searchBtn) {
+          searchBtn.addEventListener('click', performSearch);
+          searchInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+              performSearch();
+            }
+          });
+        }
+      }
+      
+      // Inițializare funcții
+      setCategoryFromArticle();
+      setArticleDate();
+      loadRelatedArticles();
+      setupCategoryRedirects();
+      checkSavedCategory();
+      setupArticleSearch();
+      
+      // Adaugă eveniment pentru butonul de meniu mobil
+      const mobileBtn = document.getElementById('mobileMenuBtn');
+      const navLinks = document.querySelector('.nav-links');
+      
+      if (mobileBtn && navLinks) {
+        mobileBtn.addEventListener('click', () => {
+          navLinks.classList.toggle('active');
+        });
+      }
+      
+      // Adaugă event listeners pentru butoanele de categorie pe pagina de articol
+      document.querySelectorAll('.cat-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          // Elimină clasa active de la toate butoanele
+          document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('active'));
+          // Adaugă clasa active la butonul apăsat
+          btn.classList.add('active');
+        });
+      });
+    });
+    
+
+  </script>
+</body>
+</html>
