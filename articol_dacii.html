@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dacii și Misterul Cetăților Ascunse din Munți | Legende Românești</title>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;700&family=Open+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="images/Gemini_Generated_Image_6dan7s6dan7s6dan (1).png" type="image/x-icon">
+  
+  <!-- Stiluri specifice pentru paginile de articol -->
+  <style>
+    /* Stiluri pentru conținutul articolului */
+    .article-container {
+      max-width: 1200px;
+      margin: 40px auto;
+      background: var(--card-bg);
+      padding: 50px;
+      border-radius: 8px;
+      box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+      border: 1px solid var(--border-color);
+    }
+
+    [data-theme="dark"] .article-container {
+      box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+    }
+
+    .article-header {
+      margin-bottom: 40px;
+      text-align: center;
+      padding-bottom: 30px;
+      border-bottom: 2px solid var(--border-color);
+    }
+
+    .article-category {
+      display: inline-block;
+      background: var(--primary-color);
+      color: white;
+      padding: 8px 20px;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .article-title {
+      font-size: 3rem;
+      line-height: 1.2;
+      margin-bottom: 25px;
+      color: var(--text-color);
+    }
+
+    .article-meta {
+      color: #666;
+      font-size: 0.95rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .article-meta span {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .article-meta i {
+      font-style: normal;
+      color: var(--primary-color);
+    }
+
+    .article-image-wrapper {
+      position: relative;
+      width: 100%;
+      max-width: 900px;
+      height: 500px;
+      margin: 30px auto;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    .article-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 8px;
+      display: block;
+    }
+
+    .image-caption {
+      text-align: center;
+      font-style: italic;
+      color: #666;
+      margin-top: 10px;
+      font-size: 0.9rem;
+    }
+
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: var(--text-color);
+    }
+
+    .article-content h2 {
+      font-size: 2rem;
+      margin: 50px 0 20px;
+      color: var(--primary-color);
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .article-content h3 {
+      font-size: 1.6rem;
+      margin: 40px 0 15px;
+      color: var(--accent-color);
+    }
+
+    .article-content p {
+      margin-bottom: 25px;
+      text-align: justify;
+    }
+
+    .article-content blockquote {
+      border-left: 4px solid var(--primary-color);
+      padding-left: 30px;
+      margin: 40px 0;
+      font-style: italic;
+      color: #666;
+      font-size: 1.2rem;
+    }
+
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin: 30px 0;
+    }
+
+    .article-footer {
+      margin-top: 50px;
+      padding-top: 30px;
+      border-top: 2px solid var(--border-color);
+    }
+
+    .back-button {
+      display: inline-block;
+      background: var(--primary-color);
+      color: white;
+      padding: 12px 30px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background-color 0.3s;
+      margin-top: 20px;
+    }
+
+    .back-button:hover {
+      background: var(--accent-color);
+    }
+
+    /* Responsive pentru articol */
+    @media (max-width: 768px) {
+      .article-container {
+        padding: 30px 20px;
+        margin: 20px auto;
+      }
+
+      .article-title {
+        font-size: 2.2rem;
+      }
+
+      .article-meta {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .article-content {
+        font-size: 1rem;
+      }
+
+      .article-content h2 {
+        font-size: 1.8rem;
+      }
+
+      .article-content h3 {
+        font-size: 1.4rem;
+      }
+
+      .article-image-wrapper {
+        height: 350px;
+        max-width: 95%;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .article-image-wrapper {
+        height: 250px;
+      }
+    }
+
+    /* Breadcrumb */
+    .breadcrumb {
+      margin: 20px 0;
+      font-size: 0.9rem;
+      color: #666;
+    }
+
+    .breadcrumb a {
+      color: var(--primary-color);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--accent-color);
+      text-decoration: underline;
+    }
+
+    .breadcrumb span {
+      margin: 0 10px;
+    }
+
+    /* NEW: Container pentru articole din aceeași categorie */
+    .related-articles-container {
+      display: none; /* Inițial ascuns */
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 30px;
+      background: var(--card-bg);
+      border-radius: 8px;
+      box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+      border: 1px solid var(--border-color);
+    }
+
+    .related-articles-container.active {
+      display: block; /* Afișat când este activ */
+    }
+
+    .related-articles-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 30px;
+      padding-bottom: 15px;
+      border-bottom: 2px solid var(--border-color);
+    }
+
+    .related-articles-title {
+      font-size: 1.8rem;
+      color: var(--primary-color);
+      margin: 0;
+    }
+
+    .close-related-btn {
+      background: transparent;
+      border: none;
+      font-size: 1.5rem;
+      color: var(--text-color);
+      cursor: pointer;
+      padding: 5px 10px;
+      border-radius: 4px;
+      transition: background-color 0.3s;
+    }
+
+    .close-related-btn:hover {
+      background: var(--border-color);
+    }
+
+    .related-articles-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .related-article-card {
+      background: var(--card-bg);
+      border-radius: 8px;
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+      border: 1px solid var(--border-color);
+    }
+
+    .related-article-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    }
+
+    .related-article-image {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .related-article-content {
+      padding: 20px;
+    }
+
+    .related-article-category {
+      display: inline-block;
+      background: var(--primary-color);
+      color: white;
+      padding: 4px 12px;
+      border-radius: 4px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+
+    .related-article-title {
+      font-size: 1.2rem;
+      margin: 0 0 10px 0;
+      color: var(--text-color);
+    }
+
+    .related-article-link {
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+
+    .related-article-link:hover .related-article-title {
+      color: var(--primary-color);
+    }
+
+    .related-article-meta {
+      font-size: 0.9rem;
+      color: #666;
+      margin-top: 10px;
+    }
+
+    /* Buton pentru înapoi la articol */
+    .back-to-article-btn {
+      display: inline-block;
+      background: var(--accent-color);
+      color: white;
+      padding: 10px 20px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 20px;
+      transition: background-color 0.3s;
+    }
+
+    .back-to-article-btn:hover {
+      background: var(--primary-color);
+    }
+
+    /* Stiluri specifice pentru articolul despre Daci */
+    .quote-block {
+      border-left: 4px solid #8B4513;
+      padding-left: 25px;
+      margin: 30px 0;
+      font-style: italic;
+      color: #555;
+      font-size: 1.1rem;
+      background: rgba(139, 69, 19, 0.05);
+      padding: 20px 25px;
+      border-radius: 0 8px 8px 0;
+    }
+
+    .fortress-list {
+      margin: 20px 0;
+      padding-left: 25px;
+    }
+
+    .fortress-list li {
+      margin-bottom: 10px;
+      position: relative;
+    }
+
+    .fortress-list li:before {
+      content: "🏔️";
+      position: absolute;
+      left: -25px;
+    }
+
+    .discovery-list {
+      margin: 20px 0;
+      padding-left: 25px;
+    }
+
+    .discovery-list li {
+      margin-bottom: 15px;
+      position: relative;
+    }
+
+    .discovery-list li:before {
+      content: "🔍";
+      position: absolute;
+      left: -25px;
+    }
+
+    .bibliography {
+      margin-top: 50px;
+      padding-top: 20px;
+      border-top: 2px solid var(--border-color);
+    }
+
+    .bibliography h2 {
+      color: var(--primary-color);
+      margin-bottom: 20px;
+    }
+
+    .bibliography-list {
+      list-style-type: none;
+      padding-left: 0;
+    }
+
+    .bibliography-list li {
+      margin-bottom: 15px;
+      padding-left: 20px;
+      text-indent: -20px;
+    }
+
+    .bibliography-list em {
+      font-style: italic;
+    }
+
+    .bibliography-date {
+      text-align: right;
+      font-size: 0.9rem;
+      color: #666;
+      margin-top: 20px;
+    }
+
+    .table-container {
+      overflow-x: auto;
+      margin: 30px 0;
+    }
+
+    .fortress-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+    }
+
+    .fortress-table th {
+      background: var(--primary-color);
+      color: white;
+      padding: 12px;
+      text-align: left;
+    }
+
+    .fortress-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .fortress-table tr:hover {
+      background: rgba(0, 21, 119, 0.03);
+    }
+  </style> 
+</head>
+<body>
+
+  <!-- HEADER - IDENTIC CU INDEX.HTML -->
+  <header class="main-header">
+    <div class="header-top">
+      <div class="container flex-row">
+        <span class="date-display" id="currentDate"></span>
+        <div class="socials">
+          <a href="https://www.facebook.com/profile.php?id=61581979617355" target="_blank">Facebook</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-main">
+      <div class="container flex-row">
+        <div class="logo">
+          <a href="index.html">LEGENDE<span>ROMÂNEȘTI</span></a>
+        </div>
+        
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="Caută articole..." aria-label="Caută">
+          <button id="searchBtn">🔍</button>
+        </div>
+
+        <div class="theme-switch-wrapper">
+           <label class="theme-switch" for="checkbox">
+            <input type="checkbox" id="checkbox" />
+            <div class="slider round"></div>
+          </label>
+        </div>
+        
+        <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+      </div>
+    </div>
+
+    <nav class="main-nav" id="mainNav">
+      <div class="container">
+        <ul class="nav-links">
+          <li><button class="cat-btn" data-cat="toate">Toate Categoriile</button></li>
+          <li><button class="cat-btn" data-cat="istorie-antica">Istorie Antică</button></li>
+          <li><button class="cat-btn" data-cat="evul-mediu">Evul Mediu</button></li>
+          <li><button class="cat-btn" data-cat="epoca-moderna">Epoca Modernă</button></li>
+          <li><button class="cat-btn" data-cat="romania-contemporana">Contemporan</button></li>
+          <li><button class="cat-btn" data-cat="legende">Legende & Mituri</button></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- CONȚINUTUL ARTICOLULUI -->
+  <main class="container">
+    <!-- Breadcrumb pentru navigație -->
+    <nav class="breadcrumb">
+      <a href="index.html">Acasă</a>
+      <span>/</span>
+      <a href="#" id="breadcrumbCategoryLink">Istorie Antică</a>
+      <span>/</span>
+      <span id="breadcrumbCurrent">Dacii și Misterul Cetăților Ascunse</span>
+    </nav>
+
+    <div class="article-container" id="articleMainContent">
+      <!-- Header articol -->
+      <div class="article-header">
+        <div class="article-category" id="articleCategoryTag">Istorie Antică</div>
+        <h1 class="article-title" id="articleTitle">Dacii și Misterul Cetăților Ascunse din Munți</h1>
+        <div class="article-meta">
+          <span><i>📅</i> <span id="articleDate">Data publicării</span></span>
+          <span><i>⏱️</i> Timp de citire: 9 min</span>
+          <span><i>👁️</i> 3.245 vizualizări</span>
+        </div>
+      </div>
+
+      <div class="article-container">
+        <header class="article-header">
+          <h1 class="article-title">Dacii și Misterul Cetăților Ascunse: Arhitectură și Strategie în Inima Carpaților</h1>
+          <p class="article-subtitle">O analiză arheologică și strategică a sistemului defensiv dacic din Munții Orăștiei și nu numai</p>
+          <div class="article-meta">
+            <span>Arheologie dacică</span>
+            <span>Istorie militară antică</span>
+            <span>Inginerie defensivă</span>
+          </div>
+        </header>
+        
+        <div class="article-image-wrapper">
+          <img src="images/daci-2331495643.jpg" alt="Cetatea dacică Sarmizegetusa Regia din Munții Orăștiei" class="article-image">
+        </div>
+        <p class="image-caption" style="margin-bottom: 20px;">Cetatea dacică Sarmizegetusa Regia, capitala spirituală și politică a statului dac</p>
+        
+        <div class="article-content">
+          <p>În inima impenetrabilă a Munților Orăștiei, acolo unde stâncile se înălță ca niște gigantice cetăți naturale și unde pădurile seculare păstrează tainele unui trecut îndepărtat, civilizația dacică a sculptat în stâncă și pământ una dintre cele mai remarcabile realizări arhitecturale și militare ale antichității europene. Cetățile dacice nu sunt simple fortificații, ci complexe sisteme defensive care integreau geniul strategic cu respectul pentru mediul natural, creând o simbioză unică între arta fortificației și topografia montană. Acest studiu își propune să exploreze misterul acestor cetăți ascunse, analizând nu doar componentele lor fizice, ci și contextul istoric, strategic și spiritual care a determinat construcția lor în locuri atât de inaccesibile.</p>
+          
+          <div class="quote-block">
+            "Cetățile dacice din Munții Orăștiei reprezintă cel mai elaborat sistem defensiv din Europa preromană. Ele nu erau simple fortărețe izolate, ci noduri într-o rețea strategică complexă care controla accesul în inima statului dac." — Dr. Ioan Glodariu, specializat în arheologia dacică
+          </div>
+          
+          <h2>Contextul istoric: Statul dac sub Burebista și Decebal</h2>
+          
+          <p>Pentru a înțelege logica construcției cetăților montane, trebuie să plasăm aceste realizări în contextul istoric al secolelor I î.Hr. și I d.Hr., perioadă în care statul dac atinge apogeul său politic și militar. Sub conducerea lui Burebista (82-44 î.Hr.), dacii creează primul stat centralizat din spațiul carpato-dunărean, care controla un teritoriu vast între Tisa, Nistru, Balcani și cursul mijlociu al Dunării. Această unificare politică a permis mobilizarea resurselor necesare pentru proiecte arhitecturale ambițioase. Mai târziu, sub domnia lui Decebal (87-106 d.Hr.), confruntarea iminentă cu Imperiul Roman sub Traian a accelerat procesul de fortificare a zonelor montane. Cetățile nu mai erau doar centre administrative sau religioase, ci devau baze strategice pentru rezistența împotriva expansiunii romane.</p>
+          
+          <h3>Motivațiile pentru construcția în zone montane</h3>
+          
+          <p>Alegera locațiilor montane pentru cetăți nu a fost aleatoare, ci a răspuns unor necesități strategice precise. În primul rând, relieful accidentat oferea avantaje defensive naturale extraordinare: poziții dominante care permiteau controlul vizual asupra întregii regiuni, acces dificil care îngreuna atacurile și asediile, și posibilitatea de a utiliza elementele naturale (stânci, râpe, pante abrupte) ca părți integrante ale sistemului defensiv. În al doilea rând, zonele montane ofereau securitate față de invaziile popoarelor nomade din stepă, care preferau terenuri deschise pentru tacticile lor de cavalerie. În al treilea rând, munții asigurau izolarea necesară centrelor religioase și administrative față de influențele străine.</p>
+          
+          <div class="quote-block">
+            "Topografia Munților Orăștiei a fost transformată dintr-un obstacol natural într-un avantaj strategic de către inginerii daci. Fiecare stâncă, fiecare pantă, fiecare vârf a fost integrat în sistemul defensiv cu o ingeniozitate remarcabilă pentru epocă." — Prof. Sorin Cociș, Universitatea Babeș-Bolyai
+          </div>
+          
+          <h2>Sistemul cetăților dacice: o rețea defensivă integrată</h2>
+          
+          <p>Cetățile dacice nu funcționau izolat, ci formau un sistem integrat care acoperea întregul teritoriu strategic al statului dac. Această rețea putea fi împărțită pe mai multe niveluri funcționale: cetăți de frontieră care controlau accesul în regiune, cetăți intermediare care asigurau legătura și logistică, și cetăți centrale care serveau ca reședințe regale, centre religioase și ultimele puncte de rezistență. Fiecare cetate avea o funcție specifică în cadrul acestui sistem, iar distanțele dintre ele erau calculate astfel încât să permită comunicarea rapidă prin semnale de fum sau reflectoare, dar și deplasarea trupelor de ajutor în caz de necesitate.</p>
+          
+          <h3>Principalele cetăți dacice și caracteristicile lor</h3>
+          
+          <div class="table-container">
+            <table class="fortress-table">
+              <thead>
+                <tr>
+                  <th>Cetatea</th>
+                  <th>Altitudine</th>
+                  <th>Funcția principală</th>
+                  <th>Descoperiri importante</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Sarmizegetusa Regia</strong></td>
+                  <td>1.200 m</td>
+                  <td>Capitală politică și religioasă</td>
+                  <td>Sanctuare circulare, palat regal, tezaur</td>
+                </tr>
+                <tr>
+                  <td><strong>Costești-Cetățuie</strong></td>
+                  <td>560 m</td>
+                  <td>Cetate militară de frontieră</td>
+                  <td>Turnuri de veghe, ziduri masive</td>
+                </tr>
+                <tr>
+                  <td><strong>Blidaru</strong></td>
+                  <td>980 m</td>
+                  <td>Cetate de refugiu și depozitare</td>
+                  <td>Depozite de cereale, cisternă</td>
+                </tr>
+                <tr>
+                  <td><strong>Piatra Roșie</strong></td>
+                  <td>833 m</td>
+                  <td>Cetate de apărare intermediară</td>
+                  <td>Portițe ascunse, galerii subterane</td>
+                </tr>
+                <tr>
+                  <td><strong>Bănița</strong></td>
+                  <td>920 m</td>
+                  <td>Cetate cu rol religios</td>
+                  <td>Altar de sacrificii, artefacte rituale</td>
+                </tr>
+                <tr>
+                  <td><strong>Căpâlna</strong></td>
+                  <td>670 m</td>
+                  <td>Cetate de control al accesului</td>
+                  <td>Poarta monumentală, drum pavat</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          
+          <h2>Tehnici de construcție și inovații ingineresti</h2>
+          
+          <p>Inginerii daci au demonstrat o măiestrie remarcabilă în adaptarea tehnicilor de construcție la condițiile specifice mediului montan. Cel mai caracteristic element arhitectonic este zidul dacic, construit folosind tehnica <em>murus dacicus</em>. Această tehnică implica utilizarea a două paralele de blocuri masive de andezit, între care se turna un amestec de piatră spartă și mortar. Blocurile exterioare erau perfect căptușite și asamblate fără mortar, folosind doar forța gravitației și precizia tăierii. Rezultatul erau ziduri cu o grosime de 2-3 metri, extrem de rezistente la impactul armelor de asediu și la intemperii. Inovația inginerilor daci a constat și în integrarea structurilor defensive cu elementele naturale: stâncile erau sculptate pentru a forma parapete, terasele naturale erau transformate în platforme de tragere, iar râpele adânci erau incorporate în sistemul defensiv ca bariere naturale.</p>
+          
+          <ul class="fortress-list">
+            <li><strong>Sistemul hidraulic:</strong> Cetățile erau echipate cu canalizări sofisticate, fântâni adânci și rezervoare pentru apă pluvială care asigurau autonomie în caz de asediu.</li>
+            <li><strong>Drumuri de acces:</strong> S-au descoperit drumuri pavate cu piatră care urcau în spirală spre cetăți, proiectate pentru a permite deplasarea căruțelor și a trupelor.</li>
+            <li><strong>Portițe secrete:</strong> Multe cetăți aveau pasaje ascunse care permiteau ieșiri și intrări discrete, utile pentru misiuni de recunoaștere sau aprovizionare.</li>
+            <li><strong>Puncte de observație:</strong> Turnurile de veghe erau poziționate astfel încât să ofere vizibilitate de 360 de grade asupra întregii regiuni.</li>
+          </ul>
+          
+          <h2>Viața în cetățile dacice: dimensiunea socială și economică</h2>
+          
+          <p>Cetățile dacice nu erau doar structuri militare, ci microcosmosuri sociale complete. În timp de pace, ele găzduiau comunități structurate pe ierarhii sociale precise. Stratul superior era format din aristocrația dacică (pileati), clasele de mijloc includeau meșteșugari, comercianți și preoți, iar la bază se aflau țăranii și sclavii. Fiecare cetate avea zone funcționale distincte: cartierul regal sau al conducătorilor, sanctuarele religioase, atelierele meșteșugărești, depozitele pentru cereale și alte alimente, și locuințele populației. Economia cetăților se baza pe agricultura de terase practicată pe versanții munților, creșterea animalelor, exploatarea resurselor minerale locale (în special fierul și aurul), și comerțul cu zonele învecinate.</p>
+          
+          <h3>Organizarea spațială a unei cetăți tipice</h3>
+          
+          <ul class="fortress-list">
+            <li><strong>Acropola:</strong> Partea cea mai înaltă și bine fortificată, care găzduia construcțiile administrative și religioase importante.</li>
+            <li><strong>Cartierul aristocratic:</strong> Zone rezidențiale pentru elitele dacice, cu locuințe mai spațioase și mai bine construite.</li>
+            <li><strong>Zonele meșteșugărești:</strong> Ateliere pentru prelucrarea metalelor (în special fierării), ceramică, prelucrarea pielii și textilelor.</li>
+            <li><strong>Zonele de depozitare:</strong> Hambare subterane sau semi-îngropate pentru cereale, vin, ulei și alte produse alimentare.</li>
+            <li><strong>Sanctuarele:</strong> Complexe religioase cu altarul rotund caracteristic dac, unde se practicau ritualuri legate de cultul lui Zamolxe.</li>
+          </ul>
+          
+          <div class="quote-block">
+            "Cetățile dacice erau societăți în miniatură, perfect organizate și autosuficiente. Descoperirile arheologice arată o diferențiere socială clară, dar și un grad ridicat de specializare profesională și organizare economică." — Dr. Gelu Florea, Institutul de Arheologie și Istoria Artei Cluj-Napoca
+          </div>
+          
+          <h2>Misterul tezaurelor ascunse și legendele moderne</h2>
+          
+          <p>Una dintre cele mai fascinante aspecte ale cetăților dacice este aura de mister care le înconjoară, alimentată atât de sursele antice, cât și de folclorul modern. Potrivit unor relatări romane, în timpul celui de-al Doilea Război Daco-Roman (105-106 d.Hr.), Decebal ar fi ordonat ascunderea tezaurelor regale pentru a nu cădea în mâinile romanilor. Se spune că o parte din aurul dac ar fi fost îngropat în galerii subterane sau aruncat în râurile din apropiere. Aceste relatări au dat naștere numeroaselor legende despre comorile ascunse ale dacilor, care au inspirat căutătorii de comori de-a lungul secolelor. În folclorul local, se povestește că în nopțile de lună plină, fantomele dacilor păzesc încă comorile ascunse, iar cel care le găsește trebuie să treacă prin probe spirituale.</p>
+          
+          <h3>Descoperiri arheologice importante și interpretări</h3>
+          
+          <ul class="discovery-list">
+            <li><strong>Tezaurul de la Sâncrăieni:</strong> Descoperit în 1909, conținea peste 400 de piese de aur dac, inclusiv brățări, coliere și plăcuțe decorative.</li>
+            <li><strong>Tabletele de la Sarmizegetusa:</strong> Inscripții în alfabet grec și latin care oferă informații prețioase despre organizarea administrativă dacică.</li>
+            <li><strong>Sanctuarele circulare:</strong> Structurile de andezit dispuse în cercuri concentrice care sugerează cunoștințe astronomice avansate.</li>
+            <li><strong>Scrierile lui Dio Cassius:</strong> Istoric roman care descrie în detaliu asediul cetăților dacice și tactica de rezistență a lui Decebal.</li>
+            <li><strong>Columna lui Traian:</strong> Monumentul din Roma care înfățișează scene din războaiele daco-romane și arhitectura cetăților dacice.</li>
+          </ul>
+          
+          <h2>Cetățile dacice în patrimoniul mondial UNESCO</h2>
+          
+          <p>Recunoscând valoarea universală excepțională a acestor monumente, UNESCO a inclus în 1999 „Cetățile dacice din Munții Orăștiei” în Lista Patrimoniului Mondial. Acest recunoaștere se bazează pe trei criterii principale: reprezentarea unei capodopere a geniului creativ uman, aducerea unei mărturii unice sau cel puțin excepționale despre o tradiție culturală sau o civilizație vie sau dispărută, și constituirea unui exemplu eminament al unui tip de construcție sau ansamblu arhitectural sau tehnologic care ilustrează o etapă semnificativă în istoria omenirii. Inscrierea în lista UNESCO a dus la implementarea unor programe de conservare și restaurare, precum și la dezvoltarea unui turism cultural responsabil care contribuie la protejarea acestor situri unice.</p>
+          
+          <h2>Concluzii: Cetățile dacice ca simbol al identității și rezistenței</h2>
+          
+          <p>Cetățile dacice din munți reprezintă mult mai mult decât simple vestigii arheologice; ele sunt simboluri ale identității naționale românești, mărturii ale ingeniozității și spiritului de independență al strămoșilor noștri. Aceste structuri impunătoare, sculptate în peisajul carpatic, povestesc o istorie de mândrie, rezistență și adaptare la cele mai dificile condiții. Studiul lor continuă să dezvăluie noi mistere și să ofere perspective inedite asupra civilizației dacice, o civilizație care, în ciuda absorbției sale în Imperiul Roman, și-a păstrat o identitate distinctă și a lăsat o moștenire culturală profundă în spațiul românesc. Cetățile rămân ca niște cărți de piatră deschise, așteptând să fie citite de generațiile viitoare, să le inspire și să le transmită legătura sacră cu acest pământ și cu acești munți care i-au protejat și i-au modelat pe strămoșii noștri daci.</p>
+          
+          <div class="bibliography">
+            <h2>Bibliografie</h2>
+            <ul class="bibliography-list">
+              <li>Daicoviciu, Constantin (1972). <em>Dacii</em>. Editura Enciclopedică Română, București.</li>
+              <li>Glodariu, Ioan (1983). <em>Arhitectura daco-romană</em>. Editura Dacia, Cluj-Napoca.</li>
+              <li>MacKendrick, Paul (1975). <em>The Dacian Stones Speak</em>. University of North Carolina Press, Chapel Hill.</li>
+              <li>Oltean, Ioana A. (2007). <em>Dacia: Landscape, Colonisation and Romanisation</em>. Routledge, London.</li>
+              <li>Piso, Ioan (2005). <em>Dacia și Imperiul Roman</em>. Editura Mega, Cluj-Napoca.</li>
+              <li>Rusu, Mircea (1969). <em>Cetățile dacice din Munții Orăștiei</em>. Editura Meridiane, București.</li>
+              <li>Ștefan, Gheorghe I. (1974). <em>Civilizația dacică timpurie</em>. Editura Științifică și Enciclopedică, București.</li>
+              <li>Wilkes, John (2005). <em>The Illyrians and Dacians</em>. Blackwell Publishing, Oxford.</li>
+            </ul>
+            <div class="bibliography-date">
+              Ultima actualizare: 23/12/2025
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer articol -->
+      <div class="article-footer">
+        <a href="index.html" class="back-button">← Înapoi la toate articolele</a>
+        
+        <!-- Articole similare din aceeași categorie -->
+        <div style="margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border-color);">
+          <h3 style="margin-bottom: 15px;">Vezi și alte articole din această categorie:</h3>
+          <div id="sameCategoryArticles" style="display: flex; gap: 15px; flex-wrap: wrap;">
+            <!-- Articolele din aceeași categorie vor fi adăugate dinamic -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- NEW: Container pentru afișarea articolelor din categoria selectată -->
+    <div class="related-articles-container" id="categoryArticlesContainer">
+      <div class="related-articles-header">
+        <h2 class="related-articles-title" id="categoryArticlesTitle">Articole din categoria: <span id="currentCategoryName"></span></h2>
+        <button class="close-related-btn" id="closeCategoryBtn">✕</button>
+      </div>
+      <div class="related-articles-grid" id="categoryArticlesGrid">
+        <!-- Articolele vor fi încărcate dinamic aici -->
+      </div>
+      <a href="#" class="back-to-article-btn" id="backToArticleBtn">← Înapoi la articol</a>
+    </div>
+
+  </main>
+
+  <!-- FOOTER - IDENTIC CU INDEX.HTML -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Legende Românești. Toate drepturile rezervate.</p>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    // Funcționalități specifice pentru pagina de articol
+    document.addEventListener("DOMContentLoaded", () => {
+      let currentArticleCategory = 'istorie-antica';
+      let isShowingCategoryArticles = false;
+
+      // 1. Setează categoria din URL sau din atributul data-categorie
+      function setCategoryFromArticle() {
+        // Verifică dacă există un atribut data-categorie în body sau container
+        const articleContainer = document.querySelector('.article-container');
+        const categoryFromData = articleContainer ? articleContainer.getAttribute('data-categorie') : null;
+        
+        // Sau poți extrage din URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const categoryFromUrl = urlParams.get('cat');
+        
+        // Determină categoria
+        currentArticleCategory = categoryFromData || categoryFromUrl || 'istorie-antica';
+        
+        // Actualizează breadcrumb și tag-ul categoriei
+        const breadcrumbCategory = document.getElementById('breadcrumbCategory');
+        const categoryTag = document.getElementById('articleCategoryTag');
+        
+        if (breadcrumbCategory && categoryTag) {
+          const categoryName = getCategoryName(currentArticleCategory);
+          breadcrumbCategory.textContent = categoryName;
+          categoryTag.textContent = categoryName;
+          
+          // Adaugă atributul categoriei la container pentru filtrare
+          if (articleContainer) {
+            articleContainer.setAttribute('data-categorie', currentArticleCategory);
+          }
+        }
+      }
+      
+      // 2. Funcție helper pentru numele categoriilor
+      function getCategoryName(categoryKey) {
+        const categoryNames = {
+          'istorie-antica': 'Istorie Antică',
+          'evul-mediu': 'Evul Mediu',
+          'epoca-moderna': 'Epoca Modernă',
+          'romania-contemporana': 'România Contemporană',
+          'legende': 'Legende & Mituri',
+          'toate': 'Toate Categoriile'
+        };
+        return categoryNames[categoryKey] || 'Categorie';
+      }
+
+      // 3. Actualizează data curentă pentru articol
+      function setArticleDate() {
+        const dateElement = document.getElementById('articleDate');
+        if (dateElement) {
+          const options = { year: 'numeric', month: 'long', day: 'numeric' };
+          dateElement.textContent = new Date().toLocaleDateString('ro-RO', options);
+        }
+      }
+      
+      // 4. Funcție pentru afișarea articolelor din aceeași categorie
+      function loadSameCategoryArticles() {
+        const container = document.getElementById('sameCategoryArticles');
+        if (!container) return;
+        
+        // Simulează date pentru articole din aceeași categorie
+        const sameCategoryArticles = [
+          { 
+            title: "Civilizația traco-dacică: origini și dezvoltare", 
+            category: currentArticleCategory, 
+            link: "articol-civilizatia-dacica.html", 
+            description: "Evoluția societății dacice de la triburi la stat centralizat",
+            readTime: "7 min",
+            views: "2.890"
+          },
+          { 
+            title: "Religia dacilor: cultul lui Zamolxe", 
+            category: 'istorie-antica', 
+            link: "articol-religia-dacica.html", 
+            description: "Sistemul religios și credințele spirituale ale dacilor",
+            readTime: "6 min",
+            views: "3.120"
+          },
+          { 
+            title: "Războaiele daco-romane: strategii și tactici", 
+            category: 'istorie-antica', 
+            link: "articol-razboaiele-daco-romane.html", 
+            description: "Analiza conflictelor militare dintre daci și romani",
+            readTime: "8 min",
+            views: "4.050"
+          }
+        ];
+        
+        // Generează HTML pentru articolele din aceeași categorie
+        sameCategoryArticles.forEach(article => {
+          const articleEl = document.createElement('div');
+          articleEl.style.cssText = 'flex: 1; min-width: 200px; max-width: 300px; background: var(--card-bg); padding: 20px; border-radius: 8px; border: 1px solid var(--border-color);';
+          articleEl.innerHTML = `
+            <a href="${article.link}" style="text-decoration: none; color: inherit;">
+              <h4 style="margin: 0 0 10px 0; font-size: 1.1rem; color: var(--primary-color);">${article.title}</h4>
+              <p style="margin: 0 0 10px 0; font-size: 0.9rem; color: var(--text-color);">${article.description}</p>
+              <div style="display: flex; justify-content: space-between; font-size: 0.8rem; color: #666;">
+                <span>${article.readTime}</span>
+                <span>${article.views} viz.</span>
+              </div>
+            </a>
+          `;
+          container.appendChild(articleEl);
+        });
+      }
+
+      // 5. Funcție pentru afișarea articolelor din categoria selectată
+      function showCategoryArticles(category) {
+        if (category === 'toate') {
+          // Pentru "toate", arată articole din toate categoriile
+          loadAllArticles();
+        } else {
+          // Pentru o categorie specifică, arată doar articolele din acea categorie
+          loadCategoryArticles(category);
+        }
+        
+        // Actualizează UI
+        isShowingCategoryArticles = true;
+        document.getElementById('categoryArticlesContainer').classList.add('active');
+        document.getElementById('articleMainContent').style.display = 'none';
+        document.getElementById('currentCategoryName').textContent = getCategoryName(category);
+        
+        // Actualizează titlul din URL fără a reîncărca pagina
+        history.pushState({ category: category }, '', `?cat=${category}`);
+        
+        // Scroll la începutul secțiunii
+        document.getElementById('categoryArticlesContainer').scrollIntoView({ behavior: 'smooth' });
+      }
+
+      // 6. Funcție pentru încărcarea articolelor dintr-o anumită categorie
+      function loadCategoryArticles(category) {
+        const container = document.getElementById('categoryArticlesGrid');
+        if (!container) return;
+        
+        // Șterge conținutul anterior
+        container.innerHTML = '';
+        
+        // Simulează date pentru articole (în producție acestea ar veni dintr-o bază de date)
+        const allArticles = [
+          { 
+            id: 1, 
+            title: "Dacii și misterul cetăților din munți", 
+            category: 'istorie-antica', 
+            link: 'articol_dacii_si_misterul_cetatilor_ascunse.html', 
+            image: 'images/daci-2331495643.jpg',
+            description: 'Civilizația dacică și miturile care au supraviețuit până în zilele noastre.',
+            date: '10 Martie 2025',
+            readTime: '9 min'
+          },
+          { 
+            id: 2, 
+            title: "Castelul Bran: Între crestele Carpaților și mitul lui Dracula", 
+            category: 'evul-mediu', 
+            link: 'articol_castelul_bran.html', 
+            image: 'images/Castelul-Bran-shutterstock-3-3323005901.jpg',
+            description: 'Acolo, între crestele Carpaților, veghează tăcut asupra trecătorii un castel de piatră și mit.',
+            date: '15 Martie 2025',
+            readTime: '5 min'
+          },
+          { 
+            id: 3, 
+            title: "Noaptea de Sânziene", 
+            category: 'legende', 
+            link: 'articol_sanziene.html', 
+            image: 'images/sanziene.png',
+            description: 'Origine, mituri și magia unei nopți fermecate în folclorul românesc.',
+            date: '12 Martie 2025',
+            readTime: '8 min'
+          },
+          { 
+            id: 4, 
+            title: "Unirea Principatelor Române", 
+            category: 'epoca-moderna', 
+            link: 'articol-unirea.html', 
+            image: 'images/unirea-principatelor-romane-24-ianuarie-1859-e1548322431895.png',
+            description: 'Procesul care a dus la formarea statului național român.',
+            date: '20 Februarie 2025',
+            readTime: '6 min'
+          },
+          { 
+            id: 5, 
+            title: "Revoluția din 1989", 
+            category: 'romania-contemporana', 
+            link: 'articol-revolutie.html', 
+            image: 'images/revolutie.jpg',
+            description: 'Evenimentele care au schimbat România modernă.',
+            date: '1 Martie 2025',
+            readTime: '10 min'
+          },
+          { 
+            id: 6, 
+            title: "Vlad Țepeș: Omul și legenda", 
+            category: 'evul-mediu', 
+            link: 'articol-tepes.html', 
+            image: 'images/tepes.jpg',
+            description: 'Adevărul istoric și legendele care au creat mitul Dracula.',
+            date: '5 Martie 2025',
+            readTime: '8 min'
+          },
+          { 
+            id: 7, 
+            title: "Mihai Viteazul și Prima Unire", 
+            category: 'evul-mediu', 
+            link: 'articol_Mihai_Viteazul.html', 
+            image: 'images/mihai-viteazul-portret-de-valentin-tanase.jpg-1910001747 (1).jpg',
+            description: 'Povestea fascinantă a liderului vizionar de la 1600.',
+            date: '8 Martie 2025',
+            readTime: '7 min'
+          },
+          { 
+            id: 8, 
+            title: "România Modernă și identitatea europeană", 
+            category: 'romania-contemporana', 
+            link: 'articol_romania_moderna.html', 
+            image: 'images/romania_moderna.1.jpg',
+            description: 'O privire amplă asupra transformării României în secolul XX și XXI.',
+            date: '3 Martie 2025',
+            readTime: '9 min'
+          }
+        ];
+
+        // Filtrează articolele după categorie
+        const filteredArticles = category === 'toate' 
+          ? allArticles 
+          : allArticles.filter(article => article.category === category);
+
+        // Afișează articolele
+        filteredArticles.forEach(article => {
+          const articleCard = document.createElement('div');
+          articleCard.className = 'related-article-card';
+          articleCard.innerHTML = `
+            <a href="${article.link}" class="related-article-link">
+              <img src="${article.image}" alt="${article.title}" class="related-article-image">
+              <div class="related-article-content">
+                <div class="related-article-category">${getCategoryName(article.category)}</div>
+                <h3 class="related-article-title">${article.title}</h3>
+                <p style="font-size: 0.9rem; color: #666; margin-bottom: 10px;">${article.description}</p>
+                <div class="related-article-meta">
+                  <span>${article.date} • ${article.readTime}</span>
+                </div>
+              </div>
+            </a>
+          `;
+          container.appendChild(articleCard);
+        });
+
+        // Dacă nu există articole, afișează un mesaj
+        if (filteredArticles.length === 0) {
+          container.innerHTML = `
+            <div style="grid-column: 1 / -1; text-align: center; padding: 40px;">
+              <p style="font-size: 1.2rem; color: #666;">Nu există articole în această categorie momentan.</p>
+            </div>
+          `;
+        }
+      }
+
+      // 7. Funcție pentru încărcarea tuturor articolelor
+      function loadAllArticles() {
+        loadCategoryArticles('toate');
+      }
+
+      // 8. Funcție pentru întoarcerea la articolul principal
+      function showArticleContent() {
+        isShowingCategoryArticles = false;
+        document.getElementById('categoryArticlesContainer').classList.remove('active');
+        document.getElementById('articleMainContent').style.display = 'block';
+        
+        // Restaurează URL-ul original
+        history.pushState({}, '', window.location.pathname);
+        
+        // Scroll înapoi la articol
+        document.getElementById('articleMainContent').scrollIntoView({ behavior: 'smooth' });
+      }
+
+      // 9. Setup pentru butoanele de categorie
+      function setupCategoryButtons() {
+        const categoryBtns = document.querySelectorAll('.cat-btn');
+        
+        categoryBtns.forEach(btn => {
+          btn.addEventListener('click', (e) => {
+            e.preventDefault();
+            const category = btn.getAttribute('data-cat');
+            
+            // Elimină clasa active de la toate butoanele
+            document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('active'));
+            // Adaugă clasa active la butonul apăsat
+            btn.classList.add('active');
+            
+            // Afișează articolele din categoria selectată
+            showCategoryArticles(category);
+          });
+        });
+      }
+
+      // 10. Setup pentru butonul de închidere
+      function setupCloseButton() {
+        const closeBtn = document.getElementById('closeCategoryBtn');
+        const backBtn = document.getElementById('backToArticleBtn');
+        
+        if (closeBtn) {
+          closeBtn.addEventListener('click', showArticleContent);
+        }
+        
+        if (backBtn) {
+          backBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            showArticleContent();
+          });
+        }
+      }
+
+      // 11. Funcție pentru search pe paginile de articol
+      function setupArticleSearch() {
+        const searchInput = document.getElementById('searchInput');
+        const searchBtn = document.getElementById('searchBtn');
+        
+        function performSearch() {
+          const searchTerm = searchInput.value.trim();
+          if (searchTerm) {
+            // Redirecționează către pagina principală cu termenul de căutare
+            localStorage.setItem('searchTerm', searchTerm);
+            window.location.href = `index.html?search=${encodeURIComponent(searchTerm)}`;
+          }
+        }
+        
+        if (searchInput && searchBtn) {
+          searchBtn.addEventListener('click', performSearch);
+          searchInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+              performSearch();
+            }
+          });
+        }
+      }
+
+      // 12. Verifică parametrul din URL la încărcarea paginii
+      function checkUrlParameters() {
+        const urlParams = new URLSearchParams(window.location.search);
+        const categoryFromUrl = urlParams.get('cat');
+        
+        if (categoryFromUrl) {
+          // Găsește și activează butonul categoriei
+          const categoryBtn = document.querySelector(`.cat-btn[data-cat="${categoryFromUrl}"]`);
+          if (categoryBtn) {
+            // Elimină clasa active de la toate butoanele
+            document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('active'));
+            // Adaugă clasa active la butonul categoriei
+            categoryBtn.classList.add('active');
+            // Afișează articolele din acea categorie
+            showCategoryArticles(categoryFromUrl);
+          }
+        }
+      }
+
+      // 13. Adaugă eveniment pentru butonul de meniu mobil
+      function setupMobileMenu() {
+        const mobileBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.querySelector('.nav-links');
+        
+        if (mobileBtn && navLinks) {
+          mobileBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+          });
+        }
+      }
+
+      // 14. Gestionează butonul înapoi din browser
+      window.addEventListener('popstate', function(event) {
+        if (event.state && event.state.category) {
+          // Dacă există o categorie în state, afișează articolele din acea categorie
+          const categoryBtn = document.querySelector(`.cat-btn[data-cat="${event.state.category}"]`);
+          if (categoryBtn) {
+            document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('active'));
+            categoryBtn.classList.add('active');
+            showCategoryArticles(event.state.category);
+          }
+        } else {
+          // Dacă nu există state, arată conținutul articolului
+          showArticleContent();
+          document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('active'));
+          document.querySelector('.cat-btn[data-cat="toate"]').classList.add('active');
+        }
+      });
+
+      // 15. Update breadcrumb cu link către categoria articolului
+      function updateBreadcrumb() {
+        const breadcrumbCategory = document.getElementById('breadcrumbCategory');
+        if (breadcrumbCategory) {
+          // Schimbă din span în link pentru categoria articolului
+          const categoryName = getCategoryName(currentArticleCategory);
+          breadcrumbCategory.innerHTML = `<a href="index.html?cat=${currentArticleCategory}" style="color: var(--primary-color); text-decoration: none;">${categoryName}</a>`;
+        }
+      }
+
+      // Inițializare funcții
+      setCategoryFromArticle();
+      setArticleDate();
+      loadSameCategoryArticles();
+      setupCategoryButtons();
+      setupCloseButton();
+      setupArticleSearch();
+      setupMobileMenu();
+      checkUrlParameters();
+      updateBreadcrumb();
+    });
+  </script>
+</body>
+</html>
