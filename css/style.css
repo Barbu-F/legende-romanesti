@@ -152,6 +152,7 @@ ul { list-style: none; }
 .cat-btn:hover, .cat-btn.active {
     color: var(--accent-color);
     border-bottom: 2px solid var(--accent-color);
+    
 }
 
 /* --- GRID ARTICOLE (Layout Original + Click Peste Tot) --- */
