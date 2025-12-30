@@ -1,46 +1,46 @@
-// navigation.js - Navigație și filtrare
+// navigation.js
+document.addEventListener('DOMContentLoaded', () => {
 
-document.addEventListener('DOMContentLoaded', function() {
-    // Filtrare categorie
-    function initCategoryFilter() {
-        const categoryBtns = document.querySelectorAll('.cat-btn');
-        const articles = document.querySelectorAll('.card');
-        
+    /* ==============================
+       FILTRARE CATEGORII (INDEX)
+    ============================== */
+    const categoryBtns = document.querySelectorAll('.cat-btn');
+    const articles = document.querySelectorAll('.card');
+
+    if (categoryBtns.length > 0 && articles.length > 0) {
+
         categoryBtns.forEach(btn => {
-            btn.addEventListener('click', function() {
-                const selectedCategory = this.getAttribute('data-cat');
-                
-                // Update active button
+            btn.addEventListener('click', () => {
+                const selectedCategory = btn.dataset.cat;
+
                 categoryBtns.forEach(b => b.classList.remove('active'));
-                this.classList.add('active');
-                
-                // Filter articles
+                btn.classList.add('active');
+
                 articles.forEach(article => {
-                    if (selectedCategory === 'toate' || article.getAttribute('data-categorie') === selectedCategory) {
-                        article.classList.remove('hidden');
-                    } else {
-                        article.classList.add('hidden');
-                    }
+                    const articleCat = article.dataset.categorie;
+                    const show =
+                        selectedCategory === 'toate' ||
+                        articleCat === selectedCategory;
+
+                    article.classList.toggle('hidden', !show);
                 });
-                
-                // Save to localStorage
-                if (selectedCategory !== 'toate') {
-                    localStorage.setItem('selectedCategory', selectedCategory);
-                } else {
+
+                if (selectedCategory === 'toate') {
                     localStorage.removeItem('selectedCategory');
+                } else {
+                    localStorage.setItem('selectedCategory', selectedCategory);
                 }
             });
         });
-        
-        // Load saved category
+
+        // restore categorie salvată
         const savedCategory = localStorage.getItem('selectedCategory');
         if (savedCategory) {
-            const savedBtn = document.querySelector(`.cat-btn[data-cat="${savedCategory}"]`);
-            if (savedBtn) {
-                savedBtn.click();
-            }
+            const savedBtn = document.querySelector(
+                `.cat-btn[data-cat="${savedCategory}"]`
+            );
+            if (savedBtn) savedBtn.click();
         }
     }
 
-    initCategoryFilter();
 });
